@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Digicrati">
+  <!-- Approximation of the Digicrati "D" mark. Replace with the original logo file when available. -->
+  <path fill="#E11D2E" d="M8 8h34c27 0 50 17 50 42S69 92 42 92H8V62h30c14 0 24-5 24-12s-10-12-24-12H8z"/>
+  <path fill="#E11D2E" d="M8 8l22 22H8z"/>
+</svg>
