@@ -33,3 +33,20 @@ test('data tersimpan yang rusak diganti data contoh', () => {
   assert.deepEqual(loadList('{"a":1}', seed), seed);
   assert.deepEqual(loadList('[]', seed), []);
 });
+
+test('versi Inggris menerima nomor dengan kode negara mana pun', () => {
+  for (const wa of ['+60 12-345 6789', '0065 8123 4567', '+44 7700 900123']) {
+    assert.deepEqual(validate({ ...ok, wa }, 'en'), {}, wa);
+  }
+  assert.equal(normalizeWa('0065 8123 4567', 'en'), '6581234567');
+});
+
+test('versi Inggris meminta kode negara dan memberi pesan berbahasa Inggris', () => {
+  assert.equal(validate({ ...ok, wa: '012 345 6789' }, 'en').wa, 'Enter a WhatsApp number with its country code, for example +44 7700 900123.');
+  assert.ok(validate({ ...ok, wa: '12345' }, 'en').wa);
+  assert.equal(validate({ ...ok, nama: '' }, 'en').nama, "Enter the student's name.");
+});
+
+test('CSV versi Inggris memakai judul kolom Inggris', () => {
+  assert.equal(toCsv([], 'en'), 'Date,Name,WhatsApp,Programme,Schedule,Status');
+});

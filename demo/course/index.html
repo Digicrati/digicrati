@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Online Course Sign-up Demo | Digicrati</title>
+  <meta name="description" content="Try it: fill in the sign-up form and watch it land on the list.">
+  <meta property="og:title" content="Online Course Sign-up Demo | Digicrati">
+  <meta property="og:description" content="Try it: fill in the sign-up form and watch it land on the list.">
+  <meta property="og:image" content="https://digicrati.my.id/assets/img/og.png">
+  <link rel="icon" href="../../assets/img/mark.png">
+  <link rel="stylesheet" href="../kursus/style.css">
+</head>
+<body>
+  <p class="demo-note">A demo by Digicrati. All names and numbers are samples, and what you type stays in this browser.</p>
+
+  <header class="top">
+    <h1>Sample Course Centre</h1>
+    <p>Fill in the form and watch it land on the owner's list.</p>
+  </header>
+
+  <main>
+    <section class="panel panel--form" aria-labelledby="judul-form">
+      <h2 id="judul-form">What students see</h2>
+      <form id="form" novalidate>
+        <label for="nama">Student's name</label>
+        <input id="nama" name="nama" autocomplete="off" maxlength="80">
+        <p class="err" id="err-nama"></p>
+
+        <label for="wa">WhatsApp number</label>
+        <input id="wa" name="wa" type="tel" inputmode="tel" autocomplete="off" maxlength="20" placeholder="+44 7700 900123">
+        <p class="err" id="err-wa"></p>
+
+        <label for="program">Programme</label>
+        <select id="program" name="program">
+          <option value="">Choose a programme</option>
+          <option>English for Kids</option>
+          <option>General English</option>
+          <option>Speaking Class</option>
+          <option>IELTS Preparation</option>
+        </select>
+        <p class="err" id="err-program"></p>
+
+        <label for="jadwal">Preferred schedule</label>
+        <select id="jadwal" name="jadwal">
+          <option value="">Choose a schedule</option>
+          <option>Morning</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+          <option>Weekend</option>
+        </select>
+        <p class="err" id="err-jadwal"></p>
+
+        <button class="btn" type="submit">Sign up</button>
+        <p class="ok" id="ok" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="judul-daftar">
+      <h2 id="judul-daftar">What the owner sees</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter by status"></div>
+      <ul class="list" id="list"></ul>
+      <p class="empty" id="empty" hidden>No sign-ups with this status yet.</p>
+      <div class="tools">
+        <button class="btn btn--line" type="button" id="unduh">Download data (CSV)</button>
+        <button class="btn btn--quiet" type="button" id="ulang">Restore sample data</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Want a form like this for your course centre?</p>
+    <a class="btn btn--red" href="https://wa.me/6282162009165?text=Hello%20Digicrati%2C%20I%20tried%20the%20course%20sign-up%20demo%20and%20have%20a%20question." rel="noopener">Message Digicrati on WhatsApp</a>
+  </footer>
+
+  <script type="module" src="../kursus/app.js"></script>
+</body>
+</html>
