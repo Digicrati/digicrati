@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Demo Pendaftaran Kursus Online | Digicrati</title>
+  <meta name="description" content="Coba sendiri: isi form pendaftaran, lalu lihat datanya masuk ke daftar pendaftar.">
+  <meta property="og:title" content="Demo Pendaftaran Kursus Online | Digicrati">
+  <meta property="og:description" content="Coba sendiri: isi form pendaftaran, lalu lihat datanya masuk ke daftar pendaftar.">
+  <meta property="og:image" content="https://digicrati.my.id/assets/img/og.png">
+  <link rel="icon" href="../../assets/img/mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="demo-note">Ini demo buatan Digicrati. Semua nama dan nomor hanyalah contoh, dan isianmu hanya tersimpan di browser ini.</p>
+
+  <header class="top">
+    <h1>Lembaga Kursus Contoh</h1>
+    <p>Isi formulirnya, lalu lihat datanya langsung masuk ke daftar pemilik kursus.</p>
+  </header>
+
+  <main>
+    <section class="panel panel--form" aria-labelledby="judul-form">
+      <h2 id="judul-form">Yang dilihat calon siswa</h2>
+      <form id="form" novalidate>
+        <label for="nama">Nama calon siswa</label>
+        <input id="nama" name="nama" autocomplete="off" maxlength="80">
+        <p class="err" id="err-nama"></p>
+
+        <label for="wa">Nomor WhatsApp</label>
+        <input id="wa" name="wa" type="tel" inputmode="tel" autocomplete="off" maxlength="20" placeholder="08xx xxxx xxxx">
+        <p class="err" id="err-wa"></p>
+
+        <label for="program">Program</label>
+        <select id="program" name="program">
+          <option value="">Pilih program</option>
+          <option>English for Kids</option>
+          <option>General English</option>
+          <option>Speaking Class</option>
+          <option>IELTS Preparation</option>
+        </select>
+        <p class="err" id="err-program"></p>
+
+        <label for="jadwal">Jadwal yang diinginkan</label>
+        <select id="jadwal" name="jadwal">
+          <option value="">Pilih jadwal</option>
+          <option>Pagi</option>
+          <option>Sore</option>
+          <option>Malam</option>
+          <option>Akhir pekan</option>
+        </select>
+        <p class="err" id="err-jadwal"></p>
+
+        <button class="btn" type="submit">Daftar sekarang</button>
+        <p class="ok" id="ok" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="judul-daftar">
+      <h2 id="judul-daftar">Yang dilihat pemilik kursus</h2>
+      <div class="filters" id="filters" role="group" aria-label="Saring menurut status"></div>
+      <ul class="list" id="list"></ul>
+      <p class="empty" id="empty" hidden>Belum ada pendaftar di status ini.</p>
+      <div class="tools">
+        <button class="btn btn--line" type="button" id="unduh">Unduh data (CSV)</button>
+        <button class="btn btn--quiet" type="button" id="ulang">Kembalikan data contoh</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mau formulir seperti ini untuk lembaga kursusmu?</p>
+    <a class="btn btn--red" href="https://wa.me/6282162009165?text=Halo%20Digicrati%2C%20saya%20sudah%20mencoba%20demo%20pendaftaran%20kursus%20dan%20ingin%20bertanya." rel="noopener">Chat Digicrati di WhatsApp</a>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
